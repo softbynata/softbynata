@@ -127,7 +127,7 @@ I'm a **developer and I love cibersecurity** passionate about technology, creati
 <h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake-pink.svg" alt="Contribution Snake Animation" width="100%">
+  <img src="https://raw.githubusercontent.com/softbynata/softbynata/output/github-contribution-grid-snake-pink.svg" alt="Contribution Snake Animation" width="100%">
 </p>
 
 <!--
