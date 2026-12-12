@@ -73,23 +73,23 @@ I'm a **developer and I love cibersecurity** passionate about technology, creati
 <p align="center">
   <b>Languages</b>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,cpp&theme=light" alt="Programming Languages">
+  <img src="https://skillicons.dev/icons?i=html,css,python,java&theme=light" alt="Programming Languages">
 </p>
 
 <p align="center">
   <b>Frameworks & Libraries</b>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind,spring&theme=light" alt="Frameworks">
+  <img src="https://skillicons.dev/icons?i=react,nodejs&theme=light" alt="Frameworks">
 </p>
 
 <p align="center">
   <b>Databases & Tools</b>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,docker,figma&theme=light" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=light" alt="Tools">
 </p>
 
 <p align="center">
-  <i>Always exploring new technologies and tools! ✨</i>
+  <i>Always exploring new technologies and tools! </i>
 </p>
 
 <br>
@@ -98,7 +98,7 @@ I'm a **developer and I love cibersecurity** passionate about technology, creati
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=softbynata]&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true&count_private=true" alt="GitHub Stats">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=softbynata&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true&count_private=true" alt="GitHub Stats">
 
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=softbynata&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages">
 </p>
@@ -118,7 +118,10 @@ I'm a **developer and I love cibersecurity** passionate about technology, creati
 <h2 align="center">🌸 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=softbynata&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true" width="100%" alt="Contribution Activity Graph">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=softbynata&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true"
+    width="100%"
+    alt="Contribution Activity Graph">
 </p>
 
 <br>
